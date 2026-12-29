@@ -1,4 +1,4 @@
-# AI Act Register
+# MediaAtlas
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Act Register is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://mediaatlas.si/
+MediaAtlas provides custom language models and local AI agents that run on customers' servers. It builds models for repetitive tasks such as insurance claims, contracts, discharge letters, and customer questions, targeting banks, leasing companies, insurers, hospitals, and other enterprises that require data to stay on‑premise. The company also offers AI services like OCR, decision models, extraction, and AI Act compliance reviews.
+
+**Areas:** Custom AI · Language Models · Decision Models · OCR · AI Act Review · Banking · Insurance
+
+## MediaAtlas on APIs.io
+
+Everything profiled for MediaAtlas is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mediaatlas-si/](https://apis.io/providers/mediaatlas-si/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [MediaAtlas API](https://apis.io/apis/mediaatlas-si/mediaatlas-si-api/) — MediaAtlas API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostV1DecisionsRequest](https://apis.io/schemas/mediaatlas-si/mediaatlas-si-post-v1-decisions-request/)
+- [PostV1ExtractionsRequest](https://apis.io/schemas/mediaatlas-si/mediaatlas-si-post-v1-extractions-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mediaatlas Si Context](https://apis.io/jsonld/mediaatlas-si/mediaatlas-si-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MediaAtlas API Rules](https://apis.io/rules/mediaatlas-si/mediaatlas-si-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MediaAtlas Domain Security](https://apis.io/security/mediaatlas-si/mediaatlas-si-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [MediaAtlas Plans Pricing](https://apis.io/plans/mediaatlas-si/mediaatlas-si-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://mediaatlas.si/)
+- [Changelog](https://mediaatlas.si/changelog/ai-act.html)
+- [Terms of service](https://mediaatlas.si/terms.html)
+- [Privacy policy](https://mediaatlas.si/privacy.html)
+- [GitHub](https://github.com/mediaatlas)
+
+## API Evangelist rating
+
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 40.0 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 16.7** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mediaatlas-si/](https://apis.io/providers/mediaatlas-si/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MediaAtlas: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mediaatlas-si/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
